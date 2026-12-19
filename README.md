@@ -46,3 +46,5 @@ If you'd like to work with the code, you can find the following guides in `/docs
   - [Working with Sprites](docs/working-with-sprites.md)
 
 Please also feel free to message me if you'd like any help/advice working with the code, or have suggestions for other things you'd like to see explained here! I am actively trying to make Shattered's codebase easier for humans (not AI) to work with, and so I hope to continue expanding these docs where it makes sense to do so.
+
+i'm bored and learning how to mod this so if it sucks idk
