@@ -11,8 +11,8 @@ buildscript {
 allprojects {
 
     ext {
-        appName = 'stormy Pixel Dungeon'
-        appPackageName = 'com.stormypixel.stormypixeldungeon'
+        appName = 'Shattered Pixel Dungeon -'
+        appPackageName = 'com.shatteredpixel.shatteredpixeldungeon-'
         appDevEmail = 'stormyspd@gmail.com'
 
         //Full releases gets +2 on version code, needed for an F-Droid quirk
